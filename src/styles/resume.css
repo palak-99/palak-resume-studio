@@ -1,0 +1,69 @@
+/*
+ * Resume document styles. Used by the on-screen preview AND by the print/PDF output,
+ * so what you see is what you download. All sizes are in em so the whole document
+ * scales from a single variable (--scale) when auto-fit shrinks it to one page.
+ */
+.resume {
+  --accent: #334155;
+  --scale: 1;
+  --body-font: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --head-font: var(--body-font);
+  font-family: var(--body-font);
+  font-size: calc(10pt * var(--scale));
+  line-height: 1.38;
+  color: #111827;
+  text-align: left;
+  overflow-wrap: anywhere;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.resume * { box-sizing: border-box; }
+.resume a { color: inherit; text-decoration: none; }
+.resume h1, .resume h2, .resume p, .resume ul { margin: 0; }
+.resume .r-placeholder { color: #94a3b8; }
+
+.resume h1 { font-family: var(--head-font); font-size: 2.2em; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em; }
+.resume .r-headline { font-size: 1.1em; margin-top: 0.2em; }
+.resume .r-contact { margin-top: 0.45em; font-size: 0.95em; display: flex; flex-wrap: wrap; gap: 0 0.9em; }
+.resume .r-contact span + span::before { content: '|'; margin-right: 0.9em; color: #9ca3af; }
+
+.resume .r-section { margin-top: 1em; }
+.resume h2 { font-family: var(--head-font); font-size: 1em; font-weight: 700; break-after: avoid; margin-bottom: 0.45em; }
+.resume .r-entry { margin-top: 0.6em; break-inside: avoid; }
+.resume .r-entry:first-of-type, .resume h2 + .r-entry { margin-top: 0; }
+.resume .r-compact { margin-top: 0.25em; }
+.resume .r-row { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; }
+.resume .r-right { white-space: nowrap; font-size: 0.95em; text-align: right; }
+.resume .r-sub { color: #374151; font-size: 0.97em; }
+.resume .r-sub .r-left, .resume .r-sub.r-row .r-left { font-style: italic; }
+.resume ul { padding-left: 1.2em; margin-top: 0.25em; }
+.resume li { margin-top: 0.15em; padding-left: 0.1em; break-inside: avoid; }
+.resume .r-skill { margin-top: 0.15em; }
+.resume p + p { margin-top: 0.2em; }
+
+/* ---------- Professional ---------- */
+.tpl-professional .r-header { display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5em; padding-bottom: 0.7em; border-bottom: 2px solid var(--accent); }
+.tpl-professional h1 { color: var(--accent); }
+.tpl-professional .r-contact { flex-direction: column; align-items: flex-end; margin-top: 0; text-align: right; gap: 0.1em; }
+.tpl-professional .r-contact span + span::before { content: none; }
+.tpl-professional h2 { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.92em; color: var(--accent); background: #f1f5f9; padding: 0.25em 0.6em; border-left: 3px solid var(--accent); }
+
+/* ---------- Modern ---------- */
+.tpl-modern h1 { color: var(--accent); font-size: 2.3em; }
+.tpl-modern .r-headline { color: #4b5563; }
+.tpl-modern h2 { color: var(--accent); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.95em; padding-bottom: 0.25em; border-bottom: 1px solid var(--accent); }
+.tpl-modern .r-sub .r-left { color: #4b5563; }
+
+/* ---------- Classic ---------- */
+.tpl-classic { --body-font: 'Source Serif 4', Georgia, 'Times New Roman', serif; font-size: calc(10.5pt * var(--scale)); }
+.tpl-classic .r-header { text-align: center; }
+.tpl-classic h1 { font-size: 2em; letter-spacing: 0.02em; }
+.tpl-classic .r-contact { justify-content: center; }
+.tpl-classic h2 { text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.95em; border-bottom: 1px solid #111; padding-bottom: 0.15em; }
+
+/* ---------- Minimal ---------- */
+.tpl-minimal h1 { font-weight: 600; font-size: 2em; }
+.tpl-minimal .r-headline { color: #6b7280; }
+.tpl-minimal .r-contact { color: #4b5563; }
+.tpl-minimal h2 { font-weight: 600; font-size: 0.85em; letter-spacing: 0.16em; text-transform: uppercase; color: #6b7280; }
+.tpl-minimal .r-section { margin-top: 1.15em; }
