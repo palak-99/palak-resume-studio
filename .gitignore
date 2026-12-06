@@ -1,0 +1,21 @@
+# dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# environment and secrets
+.env
+.env.*
+!.env.example
+
+# personal data and tooling
+*.local
+resume-data/
+my-resumes/
+*.resume.json
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+npm-debug.log*
