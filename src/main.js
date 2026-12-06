@@ -18,6 +18,7 @@ import { renderEditor } from './ui/editorTab.js';
 import { renderImport } from './ui/importTab.js';
 import { renderTailor } from './ui/tailorTab.js';
 import { renderAts } from './ui/atsTab.js';
+import { renderAi } from './ui/aiTab.js';
 import { renderDesign } from './ui/designTab.js';
 import { askText, confirmDialog, toast, downloadFile } from './ui/dialogs.js';
 import { escapeHtml as esc, slugify } from './utils/text.js';
@@ -29,6 +30,7 @@ const TABS = [
   { id: 'edit', label: 'Edit', render: () => renderEditor(content) },
   { id: 'import', label: 'Import', render: () => renderImport(content, { goToEdit: () => showTab('edit') }) },
   { id: 'tailor', label: 'Tailor', render: () => renderTailor(content) },
+  { id: 'ai', label: 'AI assist', render: () => renderAi(content, { goTo: showTab }) },
   { id: 'ats', label: 'ATS check', render: () => renderAts(content, { goTo: showTab }) },
   { id: 'design', label: 'Design', render: () => renderDesign(content) },
 ];

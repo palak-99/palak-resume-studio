@@ -156,6 +156,20 @@ details.card:not([open]) > summary::after { transform: rotate(-90deg); }
 details.plain { margin-top: 10px; } details.plain summary { cursor: pointer; font-weight: 600; color: var(--primary); }
 .unplaced { white-space: pre-wrap; background: var(--bg); border-radius: 8px; padding: 10px; font-size: 12.5px; max-height: 180px; overflow: auto; }
 
+/* ---------- AI assist ---------- */
+.seg { display: flex; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+.seg button { flex: 1; border: 0; background: var(--surface); padding: 9px 8px; font-weight: 600; cursor: pointer; color: var(--muted); }
+.seg button.active { background: var(--primary-soft); color: var(--primary); }
+.tag.ok { background: #e6f4ec; color: var(--good); }
+.alert-warn { background: #fdf3dc; color: #7a5410; margin: 6px 0; }
+.compare { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; background: var(--bg); border-radius: 10px; padding: 10px 14px; margin: 10px 0; }
+.compare div { display: flex; flex-direction: column; } .compare strong { font-size: 20px; }
+.ai-change { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin: 10px 0; }
+.ai-change.flagged { border-color: #f1dca6; background: #fffaf0; }
+.diff { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }
+.diff pre { white-space: pre-wrap; margin: 2px 0 0; font: inherit; font-size: 12.5px; background: var(--bg); border-radius: 8px; padding: 8px; }
+.diff > div:last-child pre { background: #eef6ff; }
+
 /* ---------- Dialog, toast, mobile ---------- */
 .dialog { border: 0; border-radius: 14px; padding: 22px; width: min(420px, 92vw); box-shadow: 0 20px 60px rgba(15, 23, 42, 0.3); }
 .dialog::backdrop { background: rgba(15, 23, 42, 0.45); }
@@ -175,6 +189,7 @@ details.plain { margin-top: 10px; } details.plain summary { cursor: pointer; fon
   .save-status { display: none; } .brand span { display: none; }
   .app-header { padding: 0 12px; gap: 10px; }
   .w-half, .w-quarter { flex: 1 1 100%; }
+  .diff { grid-template-columns: 1fr; }
 }
 
 /* ---------- Print: only the resume, real text, correct page size ---------- */

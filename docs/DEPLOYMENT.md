@@ -37,4 +37,4 @@ Import the repository. Framework preset: **Vite**. Build command `npm run build`
 - **PDF export** uses the browser's print dialog ("Save as PDF"). This keeps text selectable for ATS parsers, but the user must pick *Save as PDF* as the destination, and turning off "Headers and footers" in the dialog gives the cleanest result.
 - **Scanned (image-only) PDFs** cannot be read. There is no OCR.
 - **Import is heuristic.** Layouts vary, so the app shows a review step and asks the user to confirm roles and dates.
-- **No AI features** are included. See "Future improvements" in the README.
+- **AI assist is optional** and works only when a visitor pastes their own Gemini key (aistudio.google.com/apikey). Without a key, every other feature still works.

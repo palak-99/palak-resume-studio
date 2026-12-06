@@ -7,6 +7,7 @@ Replace the bracketed parts with your real links. Edit the wording so it only cl
 **Resume Studio** – Browser-based resume builder and ATS checker | JavaScript, Vite, pdf.js, mammoth | [live demo URL] | [GitHub URL]
 - Built a serverless single-page app that creates, edits and exports resumes to PDF with four ATS-friendly templates and a live preview; all data stays in the user's browser (localStorage).
 - Implemented an explainable ATS scanner (about 25 weighted checks for contact details, structure, bullet quality, date consistency, length and keyword coverage) so every score point traces back to a visible reason.
+- Added optional AI assist (bring-your-own Gemini key) that tailors a resume to a job title and description, with a guard layer that blocks invented numbers and skills and shows before/after ATS scores.
 - Added PDF/DOCX import using client-side text extraction, plus a job-description tailoring tool that reorders existing content and never adds unsupported skills.
 - Wrote unit tests for the parsing and scoring logic and set up CI/CD to GitHub Pages with GitHub Actions.
 
